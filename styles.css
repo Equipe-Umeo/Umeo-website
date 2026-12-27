@@ -702,6 +702,10 @@ body:has(#metiers) {
   background: #105B63;
 }
 
+strong {
+  display: block;
+}
+
 #illustration_fondation_1 {
   position: absolute;
   top: -50px;
