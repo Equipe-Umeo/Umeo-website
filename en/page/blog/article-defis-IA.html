@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umeo - Data integrity</title>
+    <link rel="stylesheet" href="/reset.css">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="icon" type="image/x-icon" href="/img/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+    <script defer src="https://unpkg.com/swup@4"></script>
+    <script defer src="https://unpkg.com/@swup/slide-theme@2"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script defer src="/scripts.js"></script>
+    <meta name="view-transition" content="same-origin" />
+    <meta name="description" content="Umeo, consulting for the health industries: pharmaceutical, veterinary and medical devices.">
+    <meta name="keywords"
+        content="consulting, pharmaceutical, veterinary, medical devices, quality, regulatory affairs, validation">
+
+</head>
+<div id="mouse"></div>
+
+<body>
+    <header></header>
+    <main id="swup" class="transition-fade">
+        <div id="article-detail">
+            <section class="relative w__full contained mb__50">
+                <h1 class="text__center mb__50">
+                    AI: stakes and <br>
+                    <span class="yellow__text">challenges</span>
+                </h1>
+                <strong class="text__center">
+                    <p>
+                        Artificial Intelligence (AI) is everywhere, in our phones, TVs and fridges, but what about the pharmaceutical field? The stakes and benefits are significant, but what challenges come from the regulations and from the risks to the product and patient health? In this article, we look at AI and in particular its impact on computerized systems validation.
+
+                    </p>
+                </strong>
+                <h3 class="">But what is
+                    <span class="ligh__green__text workbench-bold">AI?</span>
+                </h3>
+                <p>
+                    AI is an interconnection of neural networks designed to imitate the way the human brain works. An artificial neuron is a complex function that analyses and weighs complex data in order to provide the most likely answer.
+                </p>
+                <img src="/img/shema-ia.png" alt="diagram of how AI works">
+                <p>Depending on how the neurons are organised in the network, the AI will be more or less suited to image recognition, text generation, …</p>
+                <h3 class="">Program and
+                    <span class="ligh__green__text workbench-bold">AI?</span>
+                </h3>
+                <p>An application is the result of a developer's programming, following an algorithm, to meet a desired behaviour described by the User Requirements Specification (URS); the program will always give the same answer for the same input. This is called a <span class="ligh__green__text workbench-bold">deterministic response</span>.
+                </p>
+                <p>
+                    An AI, by contrast, is the result of training a model with input and output data. It can thus learn to recognise a cat by being shown photos of cats (<span class="ligh__green__text workbench-bold">input data</span>) identified as being a cat (<span class="ligh__green__text workbench-bold">output data)</span>. The trained model will then be able to recognise a cat with a higher or lower probability depending on the amount of data it has learned. This is called a <span class="ligh__green__text workbench-bold">probabilistic response</span>.
+                </p>
+                <p>
+                    One can guess the possibilities and limits of an AI compared with a classic program. AI can process a wider range of data, but with more or less success depending on its training
+                </p>
+
+                <h3 class="">Field of application of
+                    <span class="ligh__green__text workbench-bold">AI?</span>
+                </h3>
+                <p>Given the definition of AI and how it differs from an application, AI can be used across the whole medicine life cycle wherever the amount of input data is too large for a classic application, whose algorithm was designed to process a limited set of very specific data.
+                    <br> It could be used:
+                </p>
+                <ul>
+                    <li>
+                        <p>
+                            To recruit patients ahead of clinical trials,
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            To optimise a production process,
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            To perform visual inspection at the end of a production line
+                        </p>
+                    </li>
+                </ul>
+                <h3 class="">Data - a stake for
+                    <span class="ligh__green__text workbench-bold">challenges</span>
+                </h3>
+                <p>
+                    These 3 use cases give an idea of the importance of data and of their processing before they are used to train the AI model.
+                </p>
+                <p>If data contain personal information, they must be anonymised to comply with the GDPR. It is also important for the company to have digitised its processes in order to have enough data to train the AI model. These data must also have integrity and quality, and be sorted.</p>
+
+                <h3 class="">Regulation and
+                    <span class="ligh__green__text workbench-bold">challenges</span>
+                </h3>
+                <p>Here, the existing regulatory arsenal (Annex 11 for Europe or Part 11 for the USA) allows us to validate an artificial intelligence as things stand. The following principles described in these 2 texts are enough:</p>
+                <ul>
+                    <li>
+                        <p>
+                            Automating a process must not introduce additional risk
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            A risk-based approach is needed to prove that the system put in place takes into account patient safety, data integrity and product quality.
+                        </p>
+                    </li>
+                </ul>
+                <p>In addition, Europe published the AI Act in 2024. A “ <span
+                        class="ligh__green__text workbench-bold">Critical Thinking </span> ” approach is defined there, and 4 levels of risk are described for AI, taking into account patient health, transparency about the training and validation of the model, and data quality.</p>
+
+                <h3 class=""><span class="ligh__green__text workbench-bold">challenges</span> and validation – a challenge</h3>
+                <p>In 2019 the FDA published a guidance document, “Proposed Regulatory Framework for Modifications to Artificial Intelligence/Machine Learning (AI/ML) – Based Software as a Medical Device (SaMD) – Discussion Paper and Request for Feedback”, proposing a first approach to AI validation. ISPE also proposes a similar approach in the 2nd edition of GAMP®5.
+                </p>
+                <img src="/img/shema-agile.png" alt="process validation diagram">
+
+                <p><span class="ligh__green__text workbench-bold">The great challenge of AI validation is first to validate a model trained on unbiased data, and then to maintain its validated state while an AI is supposed to keep learning from live data.
+                    </span></p>
+
+                <p>To that end, the main ideas of the validation approach are:</p>
+                <ul>
+                    <li>
+                        <p>
+                            Data processing and validation, including cleaning, transformation and preparation. The aim is to have data of integrity and quality that represent the processes as well as possible; biases that would steer the learning in the wrong direction must be avoided.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The data sets must be split into <span
+                                class="ligh__green__text workbench-bold">training, validation and test data</span>. The <span class="ligh__green__text workbench-bold">training</span> data are used to train the model and fine-tune its parameters. The <span class="ligh__green__text workbench-bold">validation</span>
+                            data are used to test the model during these iterative learning phases. <br>
+                            The test data must be independent of this iterative phase in order to test the final model in its integrated environment.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            A design phase defines the most suitable model before training and specifies it in full transparency.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Once the model is in production, <span class="ligh__green__text workbench-bold">its performance will be monitored through indicators</span>. As production data become available, the model can be enriched and tested according to the indicator measurements. This enrichment phase must go through change control in order to control the training and evolution of the model with production data.
+                        </p>
+                    </li>
+                </ul>
+                <br>
+                <strong class="text__center">
+                    <p>
+                        If only 3 essential points were to be remembered for implementing AI in a regulated pharmaceutical environment, they would be: <br>
+                        <span class="yellow__text workbench-bold">
+                            • First, have a data set available in sufficient quantity and quality to represent the process as well as possible. <br>
+                            • Do not test the model with the same data set used for training. <br>
+                            • Limit and control the model's learning once it is in production, in order to maintain the validated state of the AI.
+                        </span>
+
+                    </p>
+                </strong>
+            </section>
+        </div>
+    </main>
+    <footer></footer>
+</body>
+
+</html>

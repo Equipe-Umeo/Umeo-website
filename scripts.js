@@ -116,7 +116,15 @@ window.addEventListener('DOMContentLoaded', () => {
             </li>
 
             <li>
+                <a id="equipe" class="menu__item" href="/en/page/equipe.html">The team</a>
+            </li>
+
+            <li>
                 <a id="rencontre" class="menu__item" href="/en/page/rencontre.html">Let's meet</a>
+            </li>
+
+            <li>
+                <a id="blog" class="menu__item" href="/en/page/blog.html">Blog</a>
             </li>
 
             <li class="button yellow__bg white__text">
@@ -211,10 +219,13 @@ window.addEventListener('DOMContentLoaded', () => {
 							<a href="/en/page/metiers.html">Services</a>
 						</li>
                         <li>
+							<a href="/en/page/equipe.html">The team</a>
+						</li>
+                        <li>
 							<a href="/en/page/rencontre.html">Let's meet</a>
 						</li>
 						<li>
-							<a href="/">
+							<a href="/en/">
 								About us</a>
 						</li>
 					</ul>
