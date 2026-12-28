@@ -116,7 +116,15 @@ window.addEventListener('DOMContentLoaded', () => {
             </li>
 
             <li>
+                <a id="equipe" class="menu__item" href="/en/page/equipe.html">The team</a>
+            </li>
+
+            <li>
                 <a id="rencontre" class="menu__item" href="/en/page/rencontre.html">Let's meet</a>
+            </li>
+
+            <li>
+                <a id="blog" class="menu__item" href="/en/page/blog.html">Blog</a>
             </li>
 
             <li class="button yellow__bg white__text">
@@ -211,10 +219,13 @@ window.addEventListener('DOMContentLoaded', () => {
 							<a href="/en/page/metiers.html">Services</a>
 						</li>
                         <li>
+							<a href="/en/page/equipe.html">The team</a>
+						</li>
+                        <li>
 							<a href="/en/page/rencontre.html">Let's meet</a>
 						</li>
 						<li>
-							<a href="/">
+							<a href="/en/">
 								About us</a>
 						</li>
 					</ul>
@@ -254,12 +265,14 @@ window.addEventListener('DOMContentLoaded', () => {
         // Vérifier si l'utilisateur a déjà donné son consentement
         if (localStorage.getItem('cookiesAccepted') === 'true') {
             loadGoogleTagManager();
+            loadGoogleAnalytics()
             cookieBanner.style.display = 'none';
         }
 
         acceptButton.addEventListener('click', function () {
             localStorage.setItem('cookiesAccepted', 'true');
             loadGoogleTagManager();
+            loadGoogleAnalytics()
             cookieBanner.style.display = 'none';
         });
 
@@ -274,6 +287,24 @@ window.addEventListener('DOMContentLoaded', () => {
             j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
             })(window,document,'script','dataLayer','GTM-T9M4MC65');
+        }
+
+        function loadGoogleAnalytics() {
+            (function(i,s,o,g,r,a,m){
+                i['GoogleAnalyticsObject']=r;
+                i[r]=i[r]||function(){
+                    (i[r].q=i[r].q||[]).push(arguments);
+                },i[r].l=1*new Date();
+                a=s.createElement(o),
+                m=s.getElementsByTagName(o)[0];
+                a.async=1;
+                a.src=g;
+                m.parentNode.insertBefore(a,m);
+            })(window,document,'script','https://www.googletagmanager.com/gtag/js?id=G-07GQZXR4PM','gtag');
+        
+            gtag('js', new Date());
+        
+            gtag('config', 'G-07GQZXR4PM'); // Remplacez 'G-07GQZXR4PM' par votre identifiant GA4.
         }
     }
 

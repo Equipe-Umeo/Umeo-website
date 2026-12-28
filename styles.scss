@@ -720,6 +720,10 @@ body{
     }
 }
 
+strong{
+    display: block;
+}
+
 #illustration_fondation_1{
     position: absolute;
     top: -50px;
@@ -1764,4 +1768,11 @@ main #metiers ul.training__grid li.training__card::before {
 }
 .training__grid.training__grid--wide {
   grid-template-columns: repeat(auto-fit, minmax(300px, 520px));
+}
+
+/* Directeurs techniques : deux par ligne */
+.team__grid.team__techniques {
+  max-width: 660px;
+  margin-left: auto;
+  margin-right: auto;
 }
